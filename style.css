@@ -1,0 +1,129 @@
+/* Xóa khoảng cách mặc định của trình duyệt */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Toàn trang: font chữ, màu nền, màu chữ */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Thanh menu */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #1e3a8a;
+  color: white;
+}
+
+/* Các link trong menu */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* Rê chuột vào link thì đổi màu */
+nav a:hover {
+  color: #facc15;
+}
+
+/* Phần đầu trang */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white;
+}
+
+/* Ảnh đại diện hình tròn */
+.avatar {
+  width: 120px;
+  height: 120px;
+  line-height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: #1e3a8a;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #1e3a8a;
+}
+
+/* Nút bấm */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+}
+
+/* Các phần nội dung */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Tiêu đề mỗi phần */
+h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 5px;
+}
+
+/* Khung trắng chứa nội dung */
+.box {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Xếp 3 sở thích thành hàng ngang */
+.hobby-list {
+  display: flex;
+  gap: 15px;
+}
+
+.hobby-list .box {
+  flex: 1;
+}
+
+/* Chân trang */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e3a8a;
+  color: white;
+}
+
+/* Màn hình điện thoại: xếp sở thích thành cột dọc */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  .hobby-list {
+    flex-direction: column;
+  }
+}
